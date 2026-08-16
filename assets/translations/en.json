@@ -1,0 +1,117 @@
+{
+  "app": {
+    "title": "Weather App",
+    "subtitle": "Accurate weather, smart forecasts"
+  },
+  "splash": {
+    "subtitle": "Accurate weather, smart forecasts"
+  },
+  "home": {
+    "search": "Search",
+    "settings": "Settings",
+    "share": "Share",
+    "my_location": "My location",
+    "unit_toggle": "Toggle unit"
+  },
+  "noWeather": {
+    "title": "No weather yet 😔",
+    "subtitle": "Search for your city to see the weather",
+    "startSearch": "Start searching"
+  },
+  "loading": {
+    "weather": "Fetching weather..."
+  },
+  "error": {
+    "title": "Couldn't fetch weather",
+    "tryAgain": "Try searching again",
+    "locationDisabled": "Location services are disabled",
+    "locationDenied": "Location permission denied",
+    "locationDeniedForever": "Permission denied permanently, enable it from app settings",
+    "network": "Network error, please try again",
+    "server": "Server error, try again later",
+    "general": "An unexpected error occurred"
+  },
+  "header": {
+    "feelsLike": "Feels like",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "alert": "Weather alert",
+    "severity": "Severity"
+  },
+  "hourly": {
+    "forecast": "Next hours forecast",
+    "dayHours": "Hours forecast"
+  },
+  "daily": {
+    "forecast": "7-day forecast"
+  },
+  "weekly": {
+    "forecast": "Weekly forecast"
+  },
+  "details": {
+    "title": "More details",
+    "feelsLike": "Feels like",
+    "humidity": "Humidity",
+    "windSpeed": "Wind speed",
+    "uvIndex": "UV index",
+    "rainProb": "Rain probability",
+    "visibility": "Visibility",
+    "windDirection": "Wind direction",
+    "precipitation": "Precipitation",
+    "cloudCover": "Cloud cover",
+    "pressure": "Pressure",
+    "dewPoint": "Dew point"
+  },
+  "uv": {
+    "title": "UV Index",
+    "scale": "From low to extreme"
+  },
+  "sunpath": {
+    "title": "Sun path",
+    "dayLength": "Daylight:",
+    "now": "Now"
+  },
+  "smartTip": {
+    "title": "Smart tip",
+    "hot": "High temperature, drink plenty of water and stay in the shade.",
+    "cold": "Cold weather, wear warm clothes and protect your hands.",
+    "rain": "High chance of rain, don't forget your umbrella!",
+    "snow": "Snow expected, be careful on the roads.",
+    "uv": "UV radiation is strong, use sunscreen.",
+    "wind": "Strong winds, secure outdoor items.",
+    "good": "Great weather for outdoor activities today!"
+  },
+  "favorites": {
+    "title": "Favorite cities"
+  },
+  "stats": {
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "uv": "UV",
+    "rain": "Rain"
+  },
+  "search": {
+    "title": "Search city",
+    "hint": "Enter city name...",
+    "favorites": "Favorite cities",
+    "recent": "Recent searches"
+  },
+  "settings": {
+    "title": "Settings",
+    "tempUnit": "Temperature unit",
+    "windUnit": "Wind speed unit",
+    "autoRefresh": "Auto refresh every 30 min",
+    "language": "Language"
+  },
+  "share": {
+    "weatherNow": "Weather now in {city}",
+    "temperature": "Temperature: {temp}°",
+    "high": "High: {temp}°",
+    "low": "Low: {temp}°",
+    "humidity": "Humidity: {value}%"
+  },
+  "favorite": {
+    "add": "Add to favorites",
+    "remove": "Remove from favorites"
+  }
+}
